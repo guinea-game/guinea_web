@@ -234,6 +234,12 @@ img {
   margin: 8px 0 0;
   font-size: 13px;
 }
+.site-footer__business {
+  margin: 10px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #a89772;
+}
 
 /* ---------- Hero ---------- */
 

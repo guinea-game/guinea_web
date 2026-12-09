@@ -31,6 +31,11 @@ export function SiteFooter() {
           <a href="mailto:kimsungil322@gmail.com">문의하기</a>
         </div>
         <p className="site-footer__copy">© 2026 「기니 키우기」 운영자</p>
+        <p className="site-footer__business">
+          상호: 삼이이 · 대표자: 김성일 · 사업자등록번호: 621-29-02067
+          <br />
+          사업장 소재지: 전남광주통합특별시 북구 천지인로 59-1 · 업태/종목: 정보통신업 / 모바일 게임 소프트웨어 개발 및 공급업
+        </p>
       </div>
     </footer>
   );
